@@ -5,7 +5,6 @@ Focused on turning messy real-world engineering problems into reproducible, test
 
 - **Internship Availability**: Full-time during **2026–2027 Winter**, then **3 days/week remote for 3+ months** (Open to AI App/Agent Engineering, QA/Test-Dev, DevOps/Automation, and Lab Engineering roles)
 - **Core Stack**: `Python (asyncio / aiohttp / aiosqlite)` · `C# / .NET 8` · `Node.js (zero-dep)` · `C / C++` · `Linux / Docker / cgroup` · `Playwright / MCP` · `GitHub Actions`
-- **Contact**: `<填你的联系邮箱或留空>`
 
 ---
 
